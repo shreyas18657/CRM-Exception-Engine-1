@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# generated outputs (contain PII)
+output/*
+!output/.gitkeep
+
+# never commit real data
+*.xlsx
+clean_leads.csv
+audit_report.csv
+duplicates_removed.csv
+messy_leads.csv
