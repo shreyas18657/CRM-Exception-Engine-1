@@ -49,8 +49,6 @@ CRM-Exception-Engine-1/
 ├── data/
 │   └── sample_leads_raw.csv    # sanitized demo input
 ├── output/                     # generated files (git-ignored)
-├── docs/
-│   └── processing_summary_example.txt
 ├── requirements.txt
 └── README.md
 ~~~
