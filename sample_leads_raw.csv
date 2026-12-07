@@ -1,0 +1,6 @@
+lead_id,full_name,company,phone,email,owner,status
+101,Rahul Verma,Acme Logistics Pvt. Ltd.,9876543210,rahul@acme.io,Ananya,New
+102,Rahul Verma,Acme Logistics Limited,+91 98765-43210,rahul@acme.io,Ananya,Contacted
+103,Priya Nair,Northstar Freight Inc.,(415) 555-0192,priya.nair@northstar.com,,Qualified
+104,Karthik Rao,BlueWave Supply LLC,12345,invalid-email,Vikram,New
+105,Meera Iyer,Orbit Cargo Corp.,+1-312-555-0148,meera@orbitcargo.com,Vikram,
