@@ -1,6 +1,11 @@
-lead_id,full_name,company,phone,email,owner,status
-101,Rahul Verma,Acme Logistics Pvt. Ltd.,9876543210,rahul@acme.io,Ananya,New
-102,Rahul Verma,Acme Logistics Limited,+91 98765-43210,rahul@acme.io,Ananya,Contacted
-103,Priya Nair,Northstar Freight Inc.,(415) 555-0192,priya.nair@northstar.com,,Qualified
-104,Karthik Rao,BlueWave Supply LLC,12345,invalid-email,Vikram,New
-105,Meera Iyer,Orbit Cargo Corp.,+1-312-555-0148,meera@orbitcargo.com,Vikram,
+First Name,Last Name,Phone,Email,Company,Domain
+Ava,Patel,(469) 555-0100,AVA.PATEL@example.com,Example Hospitality LLC,example.com
+Noah,Grant,9725550101,noah.grant@example.org,Example Financial LLC,example.org
+Mia,,214-555-0102,mia@example.net,Example Events LLC,example.net
+Liam,Torres,+1 469 555 0103,liam.torres@example.io,Example Maritime LLC,example.io
+Ava,Patel,(469) 555-0100,ava.patel@example.com,Example Hospitality LLC,example.com
+Sofia,Reyes,4695550104,sofia.reyes@example.co,Example Education LLC,example.co
+Ethan,Brooks,2145550105,ethan.brooks@example.dev,Example Logistics LLC,example.dev
+Isabella,Kim,972-555-0106,isabella.kim@example.ai,Example Research LLC,example.ai
+Liam,Torres,+14695550103,liam.torres@example.io,Example Maritime LLC,example.io
+Lucas,Mendes,469.555.0107,lucas.mendes@example.app,Example Renewables LLC,example.app
